@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F1F5F8"
+    android:fitsSystemWindows="false"
+    tools:context=".MainActivity">
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintVertical_bias="0"
+        android:id = "@+id/fl_head"
+        app:layout_constraintBottom_toTopOf="@+id/bnv_head"
+        app:layout_constraintTop_toTopOf="parent">
+
+    </FrameLayout>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bnv_head"
+        android:background="#FDFDFD"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:minHeight="0dp"
+        app:itemRippleColor="@null"
+        app:itemPaddingBottom="2dp"
+        app:itemPaddingTop="2dp"
+        app:itemIconSize="25dp"
+        app:itemIconTint="@drawable/bnv_head_selector"
+        app:itemActiveIndicatorStyle="@null"
+        app:itemTextAppearanceActive="@style/head_bnv_selectedtext"
+        app:itemTextAppearanceInactive="@style/head_bnv_selectedtext"
+        app:itemTextColor="@drawable/bnv_head_selector"
+        app:labelVisibilityMode="labeled"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/fl_head"
+        app:layout_constraintVertical_bias="1"
+        app:menu="@menu/head_bnv_menu"
+       >
+
+    </com.google.android.material.bottomnavigation.BottomNavigationView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

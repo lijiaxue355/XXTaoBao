@@ -1,0 +1,636 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FDFDFD"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView
+        android:id = "@+id/cv_top_mesfg"
+        app:cardBackgroundColor="@color/statusbarcolor"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardElevation="0dp">
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            >
+            <TextView
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:id = "@+id/tv_title_mesfg"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="7dp"
+                android:layout_marginBottom="7dp"
+                android:maxLines="1"
+                android:textStyle="bold"
+                android:textSize="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text = "购物车"
+                android:textColor="#000000"
+                >
+
+            </TextView>
+            <TextView
+                app:layout_constraintVertical_bias="0.45"
+                app:layout_constraintLeft_toRightOf="@+id/tv_title_mesfg"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:layout_marginLeft="5dp"
+                android:id = "@+id/tv_count_mesfg"
+                android:maxLines="1"
+                android:textSize="14dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text = "(7)"
+                >
+
+            </TextView>
+            <androidx.cardview.widget.CardView
+                app:layout_constraintVertical_bias="0.45"
+                app:cardCornerRadius="3dp"
+                app:cardBackgroundColor="#F1F4F8"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintLeft_toRightOf="@+id/tv_count_mesfg"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                >
+
+            </androidx.cardview.widget.CardView>
+            <ImageView
+                android:id = "@+id/iv_sousuo_mesfg"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintHorizontal_bias="0.70"
+                android:layout_width="22dp"
+                android:layout_height="21dp"
+                android:src="@drawable/messousuo">
+            </ImageView>
+            <TextView
+
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintHorizontal_bias="0.84"
+                android:layout_width="wrap_content"
+                android:layout_height="21dp"
+                android:src="@drawable/meslianxi"
+                android:text="对比"
+
+
+                >
+            </TextView>
+            <TextView
+
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintHorizontal_bias="0.98"
+                android:layout_width="wrap_content"
+                android:layout_height="21dp"
+                android:src="@drawable/mesjiahao"
+                android:text="管理"
+
+                >
+            </TextView>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.cardview.widget.CardView>
+    <androidx.core.widget.NestedScrollView
+
+        android:id = "@+id/nest_buycar"
+        app:layout_constraintVertical_chainStyle="spread_inside"
+        app:layout_constraintVertical_bias="0"
+        app:layout_constraintTop_toBottomOf="@+id/cv_top_mesfg"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/cons_buycarcount"
+        android:layout_width="match_parent"
+        android:layout_height="0dp">
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id = "@+id/con_recy_buycar"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                >
+                <androidx.constraintlayout.widget.ConstraintLayout
+
+                    android:layout_width="0dp"
+                    android:layout_height="35dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+                    <androidx.cardview.widget.CardView
+                        android:layout_marginLeft="10dp"
+                        android:id  = "@+id/ll_lin0_buycarmain"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toLeftOf="@+id/ll_lin1_buycarmain"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:cardElevation="0dp"
+                        app:cardCornerRadius="5dp"
+                        app:cardBackgroundColor="#F0F4F6"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        android:layout_marginRight="5dp"
+                        android:layout_marginTop="7dp"
+                        >
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            android:orientation="horizontal"
+                            app:layout_constraintRight_toLeftOf="@+id/ll_lin1_buycarmain"
+                            >
+                            <ImageView
+                                android:layout_marginLeft="7dp"
+                                android:layout_marginRight="4dp"
+                                android:layout_gravity="center"
+                                android:layout_width="17dp"
+                                android:layout_height="17dp"
+                                android:src = "@drawable/guanfanglijian">
+
+                            </ImageView>
+                            <TextView
+                                android:layout_marginBottom="3dp"
+                                android:layout_marginTop="5dp"
+                                android:textSize="13dp"
+                                android:layout_marginRight="10dp"
+                                app:layout_constraintRight_toRightOf="parent"
+                                android:layout_gravity="center"
+                                android:layout_width="wrap_content"
+                                android:layout_height="21dp"
+                                android:src="@drawable/mesjiahao"
+                                android:text="官方立减"
+
+                                >
+                            </TextView>
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+                    <androidx.cardview.widget.CardView
+                        android:id  = "@+id/ll_lin1_buycarmain"
+                        app:layout_constraintLeft_toRightOf="@+id/ll_lin0_buycarmain"
+                        app:layout_constraintRight_toLeftOf="@+id/ll_lin2_buycarmain"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:cardElevation="0dp"
+                        app:cardCornerRadius="5dp"
+                        app:cardBackgroundColor="#F0F4F6"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        android:layout_marginRight="5dp"
+                        android:layout_marginTop="7dp"
+                        >
+                        <LinearLayout
+
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                          >
+                            <ImageView
+                                android:layout_marginLeft="7dp"
+                                android:layout_marginRight="4dp"
+                                android:layout_gravity="center"
+                                android:layout_width="17dp"
+                                android:layout_height="17dp"
+                                android:src = "@drawable/jiangjia">
+
+                            </ImageView>
+                            <TextView
+                                android:layout_marginBottom="3dp"
+                                android:layout_marginTop="5dp"
+                                android:textSize="13dp"
+                                android:layout_marginRight="10dp"
+                                app:layout_constraintRight_toRightOf="parent"
+                                android:layout_gravity="center"
+                                android:layout_width="wrap_content"
+                                android:layout_height="21dp"
+                                android:src="@drawable/mesjiahao"
+                                android:text="降价"
+
+                                >
+                            </TextView>
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+                    <androidx.cardview.widget.CardView
+                        android:id  = "@+id/ll_lin2_buycarmain"
+                        app:layout_constraintLeft_toRightOf="@+id/ll_lin1_buycarmain"
+                        app:layout_constraintRight_toLeftOf="@+id/ll_lin3_buycarmain"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:cardElevation="0dp"
+                        app:cardCornerRadius="5dp"
+                        app:cardBackgroundColor="#F0F4F6"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        android:layout_marginRight="5dp"
+                        android:layout_marginTop="7dp"
+                        >
+                        <LinearLayout
+
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                           >
+                            <ImageView
+                                android:layout_gravity="center"
+                                android:layout_width="17dp"
+                                android:layout_height="17dp"
+                                android:src = "@drawable/fenzu">
+
+                            </ImageView>
+                            <TextView
+                                android:layout_marginBottom="3dp"
+                                android:layout_marginTop="5dp"
+                                android:textSize="13dp"
+                                android:layout_marginRight="10dp"
+                                app:layout_constraintRight_toRightOf="parent"
+                                android:layout_gravity="center"
+                                android:layout_width="wrap_content"
+                                android:layout_height="21dp"
+                                android:src="@drawable/mesjiahao"
+                                android:text="分组"
+
+                                >
+                            </TextView>
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+                    <androidx.cardview.widget.CardView
+                        android:id  = "@+id/ll_lin3_buycarmain"
+                        app:layout_constraintLeft_toRightOf="@+id/ll_lin2_buycarmain"
+                        app:layout_constraintRight_toRightOf="parent"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:cardElevation="0dp"
+                        app:cardCornerRadius="5dp"
+                        app:cardBackgroundColor="#F0F4F6"
+                        app:layout_constraintTop_toTopOf="parent"
+                        android:layout_marginRight="5dp"
+                        android:layout_marginTop="7dp"
+                        >
+                        <LinearLayout
+
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                        >
+                            <ImageView
+                                android:layout_marginLeft="7dp"
+                                android:layout_marginRight="4dp"
+                                android:layout_gravity="center"
+                                android:layout_width="17dp"
+                                android:layout_height="17dp"
+                                android:src = "@drawable/changgou">
+
+                            </ImageView>
+                            <TextView
+                                android:layout_marginBottom="3dp"
+                                android:layout_marginTop="5dp"
+                                android:textSize="13dp"
+                                android:layout_marginRight="10dp"
+                                app:layout_constraintRight_toRightOf="parent"
+                                android:layout_gravity="center"
+                                android:layout_width="wrap_content"
+                                android:layout_height="21dp"
+                                android:src="@drawable/mesjiahao"
+                                android:text="常购"
+
+                                >
+                            </TextView>
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <LinearLayout
+                    app:layout_constraintTop_toTopOf="parent"
+                    android:layout_marginTop="10dp"
+                    app:layout_constraintRight_toRightOf="parent"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <ImageView
+                        android:layout_gravity="center"
+                        android:layout_width="17dp"
+                        android:layout_height="17dp"
+                        android:src = "@drawable/shaixuan">
+
+                    </ImageView>
+                    <TextView
+                        android:textSize="13dp"
+                        android:layout_marginRight="10dp"
+                        app:layout_constraintRight_toRightOf="parent"
+                        android:layout_gravity="center"
+                        android:layout_width="wrap_content"
+                        android:layout_height="21dp"
+                        android:src="@drawable/mesjiahao"
+                        android:text="筛选"
+
+                        >
+                    </TextView>
+                </LinearLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <androidx.cardview.widget.CardView
+                android:id = "@+id/cv_quan_buycar"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                app:cardBackgroundColor="#FDE2E7"
+                app:cardElevation="0dp"
+                app:cardCornerRadius="3dp"
+                android:layout_width="match_parent"
+                android:layout_height="25dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/con_recy_buycar"
+                >
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+                    <ImageView
+                        app:layout_constraintHorizontal_bias="0"
+                        app:layout_constraintHorizontal_chainStyle="packed"
+                        android:id = "@+id/iv_youhui_buycar"
+                        android:layout_marginLeft="10dp"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toLeftOf="@+id/tv_text0_buycar"
+                        android:layout_width="15dp"
+                        android:layout_height="25dp"
+                        android:src ="@drawable/youhui">
+
+                    </ImageView>
+                    <TextView
+                        android:textSize="12dp"
+                        android:layout_marginLeft="5dp"
+                        app:layout_constraintHorizontal_chainStyle="packed"
+                        android:id = "@+id/tv_text0_buycar"
+                        app:layout_constraintLeft_toRightOf="@+id/iv_youhui_buycar"
+                        app:layout_constraintRight_toLeftOf="@+id/tv_text1_buycar"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        android:layout_width="wrap_content"
+                        android:layout_height="21dp"
+                        android:src="@drawable/mesjiahao"
+                        android:text="您有"
+                        android:layout_marginTop="2dp"
+
+                        >
+                    </TextView>
+                    <TextView
+                        android:textSize="12dp"
+                        app:layout_constraintHorizontal_chainStyle="packed"
+                        android:id = "@+id/tv_text1_buycar"
+                        app:layout_constraintLeft_toRightOf="@+id/tv_text0_buycar"
+                        app:layout_constraintRight_toLeftOf="@+id/tv_text2_buycar"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        android:textStyle="bold"
+                        android:textColor="#FE0438"
+                        android:layout_width="wrap_content"
+                        android:layout_height="21dp"
+                        android:src="@drawable/mesjiahao"
+                        android:text="三张共180元"
+                        android:layout_marginTop="2dp"
+
+                        >
+                    </TextView>
+                    <TextView
+                        android:textSize="12dp"
+                        app:layout_constraintHorizontal_chainStyle="packed"
+                        android:id = "@+id/tv_text2_buycar"
+                        app:layout_constraintLeft_toRightOf="@+id/tv_text1_buycar"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        android:layout_width="wrap_content"
+                        android:layout_height="21dp"
+                        android:src="@drawable/mesjiahao"
+                        android:text="消费券待领取"
+                        android:layout_marginTop="2dp"
+                        >
+                    </TextView>
+                    <androidx.cardview.widget.CardView
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        android:layout_margin="3dp"
+                        app:cardElevation="0dp"
+                        app:cardBackgroundColor="#FF0439"
+                        app:cardCornerRadius="4dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent">
+                        <TextView
+                            android:layout_marginLeft="5dp"
+                            android:layout_marginRight="5dp"
+                            android:textSize="11dp"
+                            app:layout_constraintHorizontal_chainStyle="packed"
+                            app:layout_constraintLeft_toRightOf="@+id/tv_text0_buycar"
+                            app:layout_constraintRight_toLeftOf="@+id/tv_text2_buycar"
+                            app:layout_constraintTop_toTopOf="parent"
+                           android:layout_gravity="center"
+                            android:textStyle="bold"
+                            android:textColor="#ffffff"
+                            android:layout_marginTop="2dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/mesjiahao"
+                            android:text="领180元"
+
+                            >
+                        </TextView>
+                    </androidx.cardview.widget.CardView>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </androidx.cardview.widget.CardView>
+            <ImageView
+                android:background="#F2F6F9"
+                android:id = "@+id/iv_konggouwuche"
+                app:layout_constraintTop_toBottomOf="@+id/cv_quan_buycar"
+                android:layout_width="match_parent"
+                android:layout_height="250dp"
+                android:src="@drawable/gouwuche"
+
+                >
+
+            </ImageView>
+
+                 <androidx.recyclerview.widget.RecyclerView
+                     android:layout_marginTop="3dp"
+                     android:layout_marginLeft="3dp"
+                     android:layout_marginRight="3dp"
+                     android:id = "@+id/rv_wu_buycar"
+                     android:layout_width="match_parent"
+                     android:layout_height="wrap_content"
+                     app:layout_constraintLeft_toLeftOf="parent"
+                     app:layout_constraintTop_toBottomOf="@+id/iv_konggouwuche"
+                     >
+
+                 </androidx.recyclerview.widget.RecyclerView>
+
+            <LinearLayout
+                android:id = "@+id/ll_you_buycar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/recy_1_buycaritem"
+                android:background="#F2F6F9"
+                android:visibility="gone"
+                 >
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id = "@+id/rv_you_buycar"
+                    android:layout_marginTop="7dp"
+                    android:layout_width="match_parent"
+                    android:layout_marginLeft="3dp"
+                    android:layout_marginRight="3dp"
+                    android:layout_height="wrap_content"
+                    android:background="#FFFFFF"
+
+                    >
+
+                </androidx.recyclerview.widget.RecyclerView>
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id = '@+id/recy_1_buycaritem'
+                app:layout_constraintTop_toBottomOf="@+id/cv_quan_buycar"
+                android:nestedScrollingEnabled="false"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="56dp">
+
+            </androidx.recyclerview.widget.RecyclerView>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id = "@+id/cons_buycarcount"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="1"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        app:layout_constraintTop_toBottomOf="@+id/nest_buycar"
+        app:layout_constraintLeft_toLeftOf="parent"
+        android:background="#FDFDFD">
+        <CheckBox
+            android:button="@null"
+            android:background="@drawable/checkbox_selector"
+            app:layout_constraintHorizontal_bias="0"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            android:id =  "@+id/cb_allchecked_buycar"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_marginLeft="15dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@+id/tv_allchecked_buycar"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+        </CheckBox>
+        <TextView
+            android:layout_marginLeft="10dp"
+            android:id =  "@+id/tv_allchecked_buycar"
+            android:textSize="12dp"
+            app:layout_constraintLeft_toRightOf="@+id/cb_allchecked_buycar"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_width="wrap_content"
+            android:layout_height="21dp"
+            android:src="@drawable/mesjiahao"
+            android:text="全选"
+            android:textColor="#80000000"
+            >
+        </TextView>
+        <androidx.constraintlayout.widget.Guideline
+            android:id = "@+id/gl_buycar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.65"
+            >
+
+        </androidx.constraintlayout.widget.Guideline>
+        <TextView
+            app:layout_constraintHorizontal_bias="1"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            android:id =  "@+id/tv_alljiage_buycar"
+            android:textSize="12dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@+id/iv_alljiage_buycar"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_width="wrap_content"
+            android:layout_height="21dp"
+            android:src="@drawable/mesjiahao"
+            android:text="合计:"
+            android:textColor="#000000"
+            >
+        </TextView>
+        <ImageView
+            app:layout_constraintVertical_bias="1"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="@+id/gl_buycar"
+            android:id =  "@+id/iv_alljiage_buycar"
+            android:layout_width="13dp"
+            android:layout_height="15dp"
+            android:src = "@drawable/jiage"
+            app:layout_constraintLeft_toRightOf="@id/tv_alljiage_buycar"
+            app:layout_constraintRight_toLeftOf="@+id/tv_money_buycar"
+            >
+
+        </ImageView>
+        <TextView
+            android:id =  "@+id/tv_money_buycar"
+            android:text="0"
+            android:textColor="#FE6404"
+            android:textStyle="bold"
+            android:textSize="20dp"
+            android:padding="0dp"
+            app:layout_constraintVertical_bias="0.45"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:includeFontPadding="false"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintLeft_toRightOf="@id/iv_alljiage_buycar"
+            app:layout_constraintRight_toLeftOf="@+id/cv_count_buycar">
+
+        </TextView>
+        <androidx.cardview.widget.CardView
+            android:id =  "@+id/cv_count_buycar"
+            android:layout_width="110dp"
+            android:layout_height="38dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/tv_money_buycar"
+            app:layout_constraintRight_toRightOf="parent"
+            app:cardCornerRadius="5dp"
+            app:cardElevation="0dp"
+            android:layout_margin="10dp"
+            app:cardBackgroundColor="#FE6404">
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+                <TextView
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    android:textSize="14dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="21dp"
+                    android:src="@drawable/mesjiahao"
+                    android:text="结算"
+                    android:textColor="#ffffff"
+                    android:textStyle="bold"
+                    >
+                </TextView>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.cardview.widget.CardView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

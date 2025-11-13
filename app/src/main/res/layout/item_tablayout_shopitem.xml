@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="50dp"
+    android:layout_height="50dp"
+    android:background="@drawable/shopitem_selector"
+    android:id = "@+id/root_item_tablayout_shopitem"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView
+        android:id = "@+id/cv_item_tablayout_shopitem"
+        app:cardBackgroundColor="@color/shopitem_selector"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:minWidth="50dp"
+        app:cardElevation="0dp"
+        app:cardCornerRadius="3dp">
+        <ImageView
+            android:id = "@+id/iv_item_tablayout_shopitem"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/yifu"
+            android:scaleType="fitXY">
+
+        </ImageView>
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

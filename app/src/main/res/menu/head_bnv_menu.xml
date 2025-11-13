@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+     <item
+         android:id="@+id/fristpage_menu_bnv_head"
+         android:title="首页"
+         android:icon="@drawable/firstpagebnv_selector">
+
+     </item>
+    <item
+        android:id="@+id/video_menu_bnv_head"
+        android:title="视频"
+        android:icon="@drawable/videobnv_selector">
+
+    </item>
+    <item
+        android:id="@+id/message_menu_bnv_head"
+        android:title="消息"
+        android:icon="@drawable/messagebnv_selector">
+
+    </item>
+    <item
+        android:id="@+id/buycar_menu_bnv_head"
+        android:title="购物车"
+        android:icon="@drawable/buycarbnv_selector">
+
+    </item>
+    <item
+        android:id="@+id/mytaobao_menu_bnv_head"
+        android:title="我的淘宝"
+        android:icon="@drawable/mytaobaobnv_selector">
+
+    </item>
+
+</menu>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="head_bnv_selectedtext">
+        <item name="android:textSize">
+            12dp
+        </item>
+    </style>
+    <style name="tv_tablayout_home">
+        <item name="android:textSize">
+            14dp
+        </item>
+    </style>
+    <style name="AppTheme.LaunchTheme" parent="Theme.XXTaoBao">
+        <item name="android:windowBackground">
+            @drawable/yifu
+        </item>
+    </style>
+</resources>

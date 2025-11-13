@@ -1,0 +1,1197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+     <androidx.coordinatorlayout.widget.CoordinatorLayout
+         android:id = "@+id/coor_mytaobao"
+         android:layout_width="match_parent"
+         android:layout_height="wrap_content"
+         app:layout_constraintTop_toTopOf="parent"
+         app:layout_constraintLeft_toLeftOf="parent">
+         <com.google.android.material.appbar.AppBarLayout
+             android:id = "@+id/appbarlayout_mytaobao"
+             android:layout_width="match_parent"
+             android:layout_height="wrap_content">
+             <com.google.android.material.appbar.CollapsingToolbarLayout
+                 android:layout_width="match_parent"
+                 android:layout_height="wrap_content"
+                 app:layout_scrollFlags="scroll">
+                 <androidx.constraintlayout.widget.ConstraintLayout
+                     android:layout_width="match_parent"
+                     android:layout_height="wrap_content"
+                     android:background="#FEE8EA"
+                     >
+
+                     <androidx.constraintlayout.widget.ConstraintLayout
+                         android:id="@+id/contop01_mytao"
+                         android:layout_width="match_parent"
+                         android:layout_height="55dp"
+                         android:background="#FEE8EA"
+                         app:layout_constraintLeft_toLeftOf="parent"
+                         app:layout_constraintTop_toTopOf="parent">
+
+                         <androidx.cardview.widget.CardView
+                             android:id="@+id/cv_top01_title_mytop"
+                             android:layout_width="40dp"
+                             android:layout_height="40dp"
+                             android:layout_margin="10dp"
+                             app:cardCornerRadius="20dp"
+                             app:cardElevation="0dp"
+                             app:layout_constraintBottom_toBottomOf="parent"
+                             app:layout_constraintLeft_toLeftOf="parent"
+                             app:layout_constraintTop_toTopOf="parent">
+
+                             <ImageView
+                                 android:layout_width="match_parent"
+                                 android:layout_height="match_parent"
+                                 android:scaleType="centerCrop"
+                                 android:src="@drawable/mytaobaotitle">
+
+                             </ImageView>
+
+                         </androidx.cardview.widget.CardView>
+
+                         <TextView
+                             android:id="@+id/tv_top01_name_mytop"
+                             android:layout_width="wrap_content"
+                             android:layout_height="20dp"
+                             android:layout_marginLeft="10dp"
+                             android:layout_marginTop="10dp"
+                             android:text="听说你也喜欢雪"
+                             android:textColor="#000000"
+                             android:textStyle="bold"
+                             app:layout_constraintLeft_toRightOf="@+id/cv_top01_title_mytop"
+                             app:layout_constraintTop_toTopOf="parent">
+
+                         </TextView>
+
+                         <ImageView
+                             android:id="@+id/imageView"
+                             android:layout_width="15dp"
+                             android:layout_height="15dp"
+                             android:layout_marginLeft="3dp"
+                             android:layout_marginTop="13dp"
+                             android:src="@drawable/erweimalast"
+                             app:layout_constraintLeft_toRightOf="@+id/tv_top01_name_mytop"
+                             app:layout_constraintTop_toTopOf="parent">
+
+                         </ImageView>
+
+                         <androidx.cardview.widget.CardView
+                             android:id="@+id/cv_top01_huiyuan_mytop"
+                             android:layout_width="wrap_content"
+                             android:layout_height="wrap_content"
+                             android:layout_marginLeft="10dp"
+                             android:layout_marginTop="4dp"
+                             app:cardBackgroundColor="#775549"
+                             app:cardCornerRadius="4dp"
+                             app:cardElevation="0dp"
+                             app:layout_constraintLeft_toRightOf="@+id/cv_top01_title_mytop"
+                             app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                             <TextView
+                                 android:layout_width="wrap_content"
+                                 android:layout_height="wrap_content"
+                                 android:layout_margin="1dp"
+                                 android:text="青铜会员"
+                                 android:textColor="#FEE8EA"
+                                 android:textSize="9dp">
+
+                             </TextView>
+
+                         </androidx.cardview.widget.CardView>
+
+                         <ImageView
+                             android:id="@+id/iv_top01_dianpu_mytop"
+                             android:layout_width="13dp"
+                             android:layout_height="13dp"
+                             android:layout_marginLeft="5dp"
+                             android:layout_marginTop="5dp"
+                             android:src="@drawable/dianpu"
+                             app:layout_constraintLeft_toRightOf="@+id/cv_top01_huiyuan_mytop"
+                             app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                         </ImageView>
+
+                         <TextView
+                             android:id="@+id/textView"
+                             android:layout_width="wrap_content"
+                             android:layout_height="wrap_content"
+                             android:layout_marginLeft="3dp"
+                             android:layout_marginTop="4dp"
+                             android:text="关注店铺"
+                             android:textColor="#000000"
+                             android:textSize="10dp"
+                             app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                             app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                         </TextView>
+
+                         <LinearLayout
+                             android:id="@+id/ll_top01_dizhi"
+                             android:layout_width="wrap_content"
+                             android:layout_height="wrap_content"
+                             android:layout_margin="10dp"
+                             android:orientation="vertical"
+                             app:layout_constraintBottom_toBottomOf="parent"
+                             app:layout_constraintRight_toLeftOf="@+id/ll_top01_kegu"
+                             app:layout_constraintTop_toTopOf="parent">
+
+                             <ImageView
+                                 android:layout_width="20dp"
+                                 android:layout_height="20dp"
+                                 android:layout_gravity="center"
+                                 android:src="@drawable/dizhilast"
+                                 app:layout_constraintLeft_toRightOf="@+id/cv_top01_huiyuan_mytop"
+                                 app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                             </ImageView>
+
+                             <TextView
+                                 android:layout_width="wrap_content"
+                                 android:layout_height="wrap_content"
+                                 android:layout_margin="1dp"
+                                 android:text="地址"
+                                 android:textColor="#000000"
+                                 android:textSize="10dp"
+                                 app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                 app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                             </TextView>
+                         </LinearLayout>
+
+                         <LinearLayout
+                             android:id="@+id/ll_top01_kegu"
+                             android:layout_width="wrap_content"
+                             android:layout_height="wrap_content"
+                             android:layout_margin="10dp"
+                             android:orientation="vertical"
+                             app:layout_constraintBottom_toBottomOf="parent"
+                             app:layout_constraintRight_toLeftOf="@+id/ll_top01_shezhi"
+                             app:layout_constraintTop_toTopOf="parent">
+
+                             <ImageView
+                                 android:layout_width="20dp"
+                                 android:layout_height="20dp"
+                                 android:layout_gravity="center"
+                                 android:src="@drawable/guanfangkefu"
+                                 app:layout_constraintLeft_toRightOf="@+id/cv_top01_huiyuan_mytop"
+                                 app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                             </ImageView>
+
+                             <TextView
+                                 android:layout_width="wrap_content"
+                                 android:layout_height="wrap_content"
+                                 android:layout_margin="1dp"
+                                 android:text="官方客服"
+                                 android:textColor="#000000"
+                                 android:textSize="10dp"
+                                 app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                 app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                             </TextView>
+                         </LinearLayout>
+
+                         <LinearLayout
+                             android:id="@+id/ll_top01_shezhi"
+                             android:layout_width="wrap_content"
+                             android:layout_height="wrap_content"
+                             android:layout_margin="10dp"
+                             android:orientation="vertical"
+                             app:layout_constraintBottom_toBottomOf="parent"
+                             app:layout_constraintRight_toRightOf="parent"
+                             app:layout_constraintTop_toTopOf="parent">
+
+                             <ImageView
+                                 android:layout_width="20dp"
+                                 android:layout_height="20dp"
+                                 android:layout_gravity="center"
+                                 android:src="@drawable/shezhilast"
+                                 app:layout_constraintLeft_toRightOf="@+id/cv_top01_huiyuan_mytop"
+                                 app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                             </ImageView>
+
+                             <TextView
+                                 android:layout_width="wrap_content"
+                                 android:layout_height="wrap_content"
+                                 android:layout_margin="1dp"
+                                 android:text="设置"
+                                 android:textColor="#000000"
+                                 android:textSize="10dp"
+                                 app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                 app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                             </TextView>
+                         </LinearLayout>
+                     </androidx.constraintlayout.widget.ConstraintLayout>
+                     <ImageView
+                         android:id = "@+id/iv_img_notself"
+                         android:layout_width="match_parent"
+                         android:layout_height="167dp"
+                         android:scaleType="fitXY"
+                         android:src="@drawable/lastphoto"
+                         app:layout_constraintTop_toBottomOf="@+id/contop01_mytao">
+
+                     </ImageView>
+                     <androidx.constraintlayout.widget.ConstraintLayout
+                         android:layout_width="match_parent"
+                         android:layout_height="100dp"
+                         android:background="@drawable/mydingdan_mytaobao_shape"
+                         android:id="@+id/conx_mydingdan"
+                         app:layout_constraintLeft_toLeftOf="parent"
+                         app:layout_constraintTop_toBottomOf="@+id/iv_img_notself">
+                         <TextView
+                             android:id="@+id/tv_title_mydingdan"
+                             android:layout_width="wrap_content"
+                             android:layout_height="20dp"
+                             android:layout_marginLeft="10dp"
+                             android:layout_marginTop="10dp"
+                             android:text="我的订单"
+                             android:textStyle="bold"
+                             app:layout_constraintLeft_toLeftOf="parent"
+                             app:layout_constraintTop_toTopOf="parent">
+
+                         </TextView>
+                         <LinearLayout
+
+                             app:layout_constraintHorizontal_chainStyle="spread_inside"
+                             android:id="@+id/ll_daifukuan_dizhi"
+                             android:layout_width="wrap_content"
+                             android:layout_height="wrap_content"
+                             android:layout_margin="25dp"
+                             android:orientation="vertical"
+                             app:layout_constraintBottom_toBottomOf="parent"
+                             app:layout_constraintLeft_toLeftOf="parent"
+                             app:layout_constraintLeft_toRightOf="@+id/ll_daifahuo_kegu"
+                             app:layout_constraintTop_toBottomOf="@+id/tv_title_mydingdan">
+
+                             <ImageView
+                                 android:layout_width="23dp"
+                                 android:layout_height="23dp"
+                                 android:layout_gravity="center"
+                                 android:src="@drawable/daifukuan"
+                                 app:layout_constraintLeft_toRightOf="@+id/cv_top01_huiyuan_mytop"
+                                 app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                             </ImageView>
+
+                             <TextView
+                                 android:layout_width="wrap_content"
+                                 android:layout_height="wrap_content"
+                                 android:layout_marginTop="3dp"
+                                 android:text="待付款"
+                                 android:textSize="12dp"
+                                 app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                 app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                             </TextView>
+                         </LinearLayout>
+
+                         <LinearLayout
+                             android:id="@+id/ll_daifahuo_kegu"
+                             android:layout_width="wrap_content"
+                             android:layout_height="wrap_content"
+                             android:layout_margin="10dp"
+                             android:orientation="vertical"
+                             app:layout_constraintBottom_toBottomOf="parent"
+                             app:layout_constraintLeft_toRightOf="@+id/ll_daifukuan_dizhi"
+                             app:layout_constraintRight_toLeftOf="@+id/ll_daishouhuo_shezhi"
+                             app:layout_constraintTop_toBottomOf="@+id/tv_title_mydingdan">
+
+                             <ImageView
+                                 android:layout_width="23dp"
+                                 android:layout_height="23dp"
+                                 android:layout_gravity="center"
+                                 android:src="@drawable/daifahuo"
+                                 app:layout_constraintLeft_toRightOf="@+id/cv_top01_huiyuan_mytop"
+                                 app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                             </ImageView>
+
+                             <TextView
+                                 android:layout_width="wrap_content"
+                                 android:layout_height="wrap_content"
+                                 android:layout_marginTop="3dp"
+                                 android:text="待发货"
+                                 android:textSize="12dp"
+                                 app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                 app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                             </TextView>
+                         </LinearLayout>
+
+                         <LinearLayout
+                             android:id="@+id/ll_daishouhuo_shezhi"
+                             android:layout_width="wrap_content"
+                             android:layout_height="wrap_content"
+                             android:layout_margin="10dp"
+                             android:orientation="vertical"
+                             app:layout_constraintBottom_toBottomOf="parent"
+                             app:layout_constraintLeft_toRightOf="@+id/ll_daifahuo_kegu"
+                             app:layout_constraintRight_toLeftOf="@+id/ll_daipingjia_dizhi"
+                             app:layout_constraintTop_toBottomOf="@+id/tv_title_mydingdan">
+
+                             <ImageView
+                                 android:layout_width="23dp"
+                                 android:layout_height="23dp"
+                                 android:layout_gravity="center"
+                                 android:src="@drawable/daishouhuo"
+                                 app:layout_constraintLeft_toRightOf="@+id/cv_top01_huiyuan_mytop"
+                                 app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                             </ImageView>
+
+                             <TextView
+                                 android:layout_width="wrap_content"
+                                 android:layout_height="wrap_content"
+                                 android:layout_marginTop="3dp"
+                                 android:text="待收货"
+                                 android:textSize="12dp"
+                                 app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                 app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                             </TextView>
+                         </LinearLayout>
+                         <LinearLayout
+                             android:id="@+id/ll_daipingjia_dizhi"
+                             android:layout_width="wrap_content"
+                             android:layout_height="wrap_content"
+                             android:layout_margin="10dp"
+                             android:orientation="vertical"
+                             app:layout_constraintBottom_toBottomOf="parent"
+                             app:layout_constraintLeft_toRightOf="@+id/ll_daishouhuo_shezhi"
+                             app:layout_constraintRight_toLeftOf="@+id/ll_tuikuan_kegu"
+                             app:layout_constraintTop_toBottomOf="@+id/tv_title_mydingdan">
+
+                             <ImageView
+                                 android:layout_width="23dp"
+                                 android:layout_height="23dp"
+                                 android:layout_gravity="center"
+                                 android:src="@drawable/daipingjia"
+                                 app:layout_constraintLeft_toRightOf="@+id/cv_top01_huiyuan_mytop"
+                                 app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                             </ImageView>
+
+                             <TextView
+                                 android:layout_width="wrap_content"
+                                 android:layout_height="wrap_content"
+                                 android:layout_marginTop="3dp"
+                                 android:text="待评价"
+                                 android:textSize="12dp"
+                                 app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                 app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                             </TextView>
+                         </LinearLayout>
+
+                         <LinearLayout
+                             app:layout_constraintHorizontal_chainStyle="spread"
+                             android:id="@+id/ll_tuikuan_kegu"
+                             android:layout_width="wrap_content"
+                             android:layout_height="wrap_content"
+                             android:layout_margin="10dp"
+                             android:orientation="vertical"
+                             app:layout_constraintBottom_toBottomOf="parent"
+                             app:layout_constraintRight_toRightOf="parent"
+                             app:layout_constraintLeft_toRightOf="@+id/ll_daipingjia_dizhi"
+                             app:layout_constraintTop_toBottomOf="@+id/tv_title_mydingdan">
+
+                             <ImageView
+                                 android:layout_width="23dp"
+                                 android:layout_height="23dp"
+                                 android:layout_gravity="center"
+                                 android:src="@drawable/tuikuan"
+                                 app:layout_constraintLeft_toRightOf="@+id/cv_top01_huiyuan_mytop"
+                                 app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                             </ImageView>
+
+                             <TextView
+                                 android:layout_width="wrap_content"
+                                 android:layout_height="wrap_content"
+                                 android:layout_marginTop="3dp"
+                                 android:text="退款/售后"
+                                 android:textSize="12dp"
+                                 app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                 app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                             </TextView>
+                         </LinearLayout>
+
+                         <TextView
+                             android:layout_width="wrap_content"
+                             android:layout_height="wrap_content"
+                             android:layout_marginTop="6dp"
+                             android:text="全部"
+                             android:textColor="#9AA6B6"
+                             android:layout_marginRight="3dp"
+                             android:textSize="12dp"
+                             app:layout_constraintTop_toTopOf="parent"
+                             app:layout_constraintRight_toLeftOf="@+id/iv_back_mydingdan">
+
+                         </TextView>
+                         <ImageView
+                             android:layout_marginLeft="6dp"
+                             android:layout_marginTop="11dp"
+                             android:layout_marginRight="10dp"
+                             android:id = "@+id/iv_back_mydingdan"
+                             android:layout_width="9dp"
+                             android:layout_height="9dp"
+                             android:src="@drawable/buycarback1"
+                             app:layout_constraintRight_toRightOf="parent"
+                             app:layout_constraintTop_toTopOf="parent">
+
+                         </ImageView>
+                     </androidx.constraintlayout.widget.ConstraintLayout>
+                     <androidx.constraintlayout.widget.ConstraintLayout
+                         android:id = "@+id/conx_kuaidi"
+                         android:layout_width="match_parent"
+                         android:layout_height="150dp"
+                         android:background="#F4F5F9"
+                         app:layout_constraintTop_toBottomOf="@+id/conx_mydingdan"
+                         app:layout_constraintLeft_toLeftOf="parent">
+                         <androidx.cardview.widget.CardView
+                             android:layout_width="match_parent"
+                             android:layout_height="match_parent"
+                             android:layout_marginTop="10dp"
+                             android:layout_marginBottom="5dp"
+                             android:layout_marginLeft="10dp"
+                             android:layout_marginRight="10dp"
+                             app:cardCornerRadius="5dp"
+                             app:cardElevation="0dp"
+                             app:layout_constraintBottom_toBottomOf="parent"
+                             app:layout_constraintLeft_toLeftOf="parent"
+                             app:layout_constraintTop_toTopOf="parent">
+                             <androidx.constraintlayout.widget.ConstraintLayout
+                                 android:layout_width="match_parent"
+                                 android:layout_height="match_parent"
+                                 >
+                                 <LinearLayout
+                                     app:layout_constraintHorizontal_chainStyle="spread"
+                                     android:id="@+id/ll_kuadi_03"
+                                     android:layout_width="wrap_content"
+                                     android:layout_height="match_parent"
+
+                                     android:layout_marginTop="10dp"
+                                     android:layout_marginBottom="10dp"
+                                     android:orientation="vertical"
+                                     app:layout_constraintBottom_toBottomOf="parent"
+                                     app:layout_constraintLeft_toLeftOf="parent"
+                                     app:layout_constraintRight_toLeftOf="@+id/ll_shoucang_03"
+                                     app:layout_constraintTop_toTopOf="parent">
+                                     <LinearLayout
+
+                                         android:layout_width="wrap_content"
+                                         android:layout_height="wrap_content"
+                                         android:orientation="horizontal">
+                                         <ImageView
+                                             android:layout_width="16dp"
+                                             android:layout_height="16dp"
+                                             android:layout_gravity="center"
+                                             android:src="@drawable/daifukuan"
+                                             app:layout_constraintLeft_toRightOf="@+id/cv_top01_huiyuan_mytop"
+                                             app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                         </ImageView>
+
+                                         <TextView
+                                             android:textStyle="bold"
+                                             android:layout_width="wrap_content"
+                                             android:layout_height="wrap_content"
+                                             android:layout_marginLeft="2dp"
+                                             android:text="待付款"
+                                             android:textSize="13dp"
+                                             android:layout_gravity="center"
+                                             app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                             app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                         </TextView>
+                                     </LinearLayout>
+                                     <TextView
+                                         android:layout_width="wrap_content"
+                                         android:layout_height="wrap_content"
+                                         android:layout_margin="1dp"
+                                         android:text="暂无在途包裹"
+                                         android:textSize="12dp"
+                                         android:textColor="#7F8895"
+                                         app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                         app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                     </TextView>
+                                     <ImageView
+                                         android:layout_marginTop="9dp"
+                                         android:layout_marginBottom="6dp"
+                                         android:layout_width="40dp"
+                                         android:layout_height="40dp"
+                                         android:layout_gravity="center"
+                                         android:src="@drawable/messhouhou"
+                                         app:layout_constraintLeft_toRightOf="@+id/cv_top01_huiyuan_mytop"
+                                         app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                     </ImageView>
+                                     <TextView
+                                         android:layout_width="wrap_content"
+                                         android:layout_height="wrap_content"
+                                         android:layout_marginTop="2dp"
+                                         android:text="去寄/查快递"
+                                         android:textColor="#FE6404"
+                                         android:textSize="12dp"
+                                         android:layout_gravity="center"
+                                         android:textStyle="bold"
+                                         app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                         app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                     </TextView>
+                                 </LinearLayout
+                                     >
+
+                                 <LinearLayout
+
+
+                                     android:id="@+id/ll_shoucang_03"
+                                     android:layout_width="wrap_content"
+                                     android:layout_height="match_parent"
+
+                                     android:layout_marginTop="10dp"
+                                     android:layout_marginBottom="10dp"
+                                     android:orientation="vertical"
+                                     app:layout_constraintBottom_toBottomOf="parent"
+                                     app:layout_constraintLeft_toRightOf="@+id/ll_kuadi_03"
+                                     app:layout_constraintRight_toLeftOf="@+id/ll_guanzhudianpu_03"
+                                     app:layout_constraintTop_toTopOf="parent">
+                                     <LinearLayout
+                                         android:layout_width="wrap_content"
+                                         android:layout_height="wrap_content"
+                                         android:orientation="horizontal">
+                                         <ImageView
+                                             android:layout_width="16dp"
+                                             android:layout_height="16dp"
+                                             android:layout_gravity="center"
+                                             android:src="@drawable/weishoucang"
+                                             app:layout_constraintLeft_toRightOf="@+id/cv_top01_huiyuan_mytop"
+                                             app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                         </ImageView>
+
+                                         <TextView
+                                             android:textStyle="bold"
+                                             android:layout_width="wrap_content"
+                                             android:layout_height="wrap_content"
+                                             android:layout_marginLeft="2dp"
+                                             android:text="收藏"
+                                             android:textSize="13dp"
+                                             android:layout_gravity="center"
+                                             app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                             app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                         </TextView>
+                                     </LinearLayout>
+                                     <TextView
+                                         android:layout_width="wrap_content"
+                                         android:layout_height="wrap_content"
+                                         android:layout_margin="1dp"
+                                         android:text="15件收藏宝贝"
+                                         android:textSize="12dp"
+                                         android:textColor="#7F8895"
+                                         app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                         app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                     </TextView>
+                                     <ImageView
+                                         android:layout_marginTop="9dp"
+                                         android:layout_marginBottom="6dp"
+                                         android:layout_width="40dp"
+                                         android:layout_height="40dp"
+                                         android:layout_gravity="center"
+                                         android:scaleType="fitXY"
+                                         android:src="@drawable/mao"
+                                         app:layout_constraintLeft_toRightOf="@+id/cv_top01_huiyuan_mytop"
+                                         app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                     </ImageView>
+                                     <TextView
+                                         android:layout_width="wrap_content"
+                                         android:layout_height="wrap_content"
+                                         android:layout_marginTop="2dp"
+                                         android:text="官方立减15%"
+                                         android:textColor="#FE6404"
+                                         android:textSize="12dp"
+                                         android:layout_gravity="center"
+                                         android:textStyle="bold"
+                                         app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                         app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                     </TextView>
+                                 </LinearLayout>
+
+                                 <LinearLayout
+
+
+                                     android:id="@+id/ll_guanzhudianpu_03"
+                                     android:layout_width="wrap_content"
+                                     android:layout_height="match_parent"
+
+                                     android:layout_marginTop="10dp"
+                                     android:layout_marginBottom="10dp"
+                                     android:orientation="vertical"
+                                     app:layout_constraintBottom_toBottomOf="parent"
+                                     app:layout_constraintLeft_toRightOf="@+id/ll_shoucang_03"
+                                     app:layout_constraintRight_toLeftOf="@+id/ll_zuji_03"
+                                     app:layout_constraintTop_toTopOf="parent">
+                                     <LinearLayout
+                                         android:layout_width="wrap_content"
+                                         android:layout_height="wrap_content"
+                                         android:orientation="horizontal">
+                                         <ImageView
+                                             android:layout_width="16dp"
+                                             android:layout_height="16dp"
+                                             android:layout_gravity="center"
+                                             android:src="@drawable/dianpu"
+                                             app:layout_constraintLeft_toRightOf="@+id/cv_top01_huiyuan_mytop"
+                                             app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                         </ImageView>
+
+                                         <TextView
+                                             android:textStyle="bold"
+                                             android:layout_width="wrap_content"
+                                             android:layout_height="wrap_content"
+                                             android:layout_marginLeft="2dp"
+                                             android:text="关注店铺"
+                                             android:textSize="13dp"
+                                             android:layout_gravity="center"
+                                             app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                             app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                         </TextView>
+                                     </LinearLayout>
+                                     <TextView
+                                         android:layout_width="wrap_content"
+                                         android:layout_height="wrap_content"
+                                         android:layout_margin="1dp"
+                                         android:text="最近加购过"
+                                         android:textSize="12dp"
+                                         android:textColor="#7F8895"
+                                         app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                         app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                     </TextView>
+                                     <ImageView
+                                         android:layout_marginTop="9dp"
+                                         android:layout_marginBottom="6dp"
+                                         android:layout_width="40dp"
+                                         android:layout_height="40dp"
+                                         android:layout_gravity="center"
+                                         android:src="@drawable/diorkouhong"
+                                         app:layout_constraintLeft_toRightOf="@+id/cv_top01_huiyuan_mytop"
+                                         app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                     </ImageView>
+                                     <TextView
+                                         android:layout_width="wrap_content"
+                                         android:layout_height="wrap_content"
+                                         android:layout_marginTop="2dp"
+                                         android:text="DIOR迪奥官..."
+                                         android:textColor="#FE6404"
+                                         android:textSize="12dp"
+                                         android:layout_gravity="center"
+                                         android:textStyle="bold"
+                                         app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                         app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                     </TextView>
+                                 </LinearLayout>
+                                 <LinearLayout
+
+                                     android:id="@+id/ll_zuji_03"
+                                     android:layout_width="wrap_content"
+                                     android:layout_height="match_parent"
+
+                                     android:layout_marginTop="10dp"
+                                     android:layout_marginBottom="10dp"
+                                     android:orientation="vertical"
+                                     app:layout_constraintBottom_toBottomOf="parent"
+                                     app:layout_constraintLeft_toRightOf="@+id/ll_guanzhudianpu_03"
+                                     app:layout_constraintRight_toRightOf="parent"
+                                     app:layout_constraintTop_toTopOf="parent">
+                                     <LinearLayout
+                                         android:layout_width="wrap_content"
+                                         android:layout_height="wrap_content"
+                                         android:orientation="horizontal">
+                                         <ImageView
+                                             android:layout_width="16dp"
+                                             android:layout_height="16dp"
+                                             android:layout_gravity="center"
+                                             android:src="@drawable/zuji"
+                                             app:layout_constraintLeft_toRightOf="@+id/cv_top01_huiyuan_mytop"
+                                             app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                         </ImageView>
+
+                                         <TextView
+                                             android:textStyle="bold"
+                                             android:layout_width="wrap_content"
+                                             android:layout_height="wrap_content"
+                                             android:layout_marginLeft="2dp"
+                                             android:text="足迹"
+                                             android:textSize="13dp"
+                                             android:layout_gravity="center"
+                                             app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                             app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                         </TextView>
+                                     </LinearLayout>
+                                     <TextView
+                                         android:layout_width="wrap_content"
+                                         android:layout_height="wrap_content"
+                                         android:layout_margin="1dp"
+                                         android:text="今天浏览一件"
+                                         android:textSize="12dp"
+                                         android:textColor="#7F8895"
+                                         app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                         app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                     </TextView>
+                                     <ImageView
+                                         android:layout_marginTop="9dp"
+                                         android:layout_marginBottom="6dp"
+                                         android:layout_width="40dp"
+                                         android:layout_height="40dp"
+                                         android:layout_gravity="center"
+                                         android:src="@drawable/yifu"
+                                         android:scaleType="fitXY"
+                                         app:layout_constraintLeft_toRightOf="@+id/cv_top01_huiyuan_mytop"
+                                         app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                     </ImageView>
+                                     <TextView
+                                         android:layout_width="wrap_content"
+                                         android:layout_height="wrap_content"
+                                         android:layout_marginTop="2dp"
+                                         android:text="1000+人付款"
+                                         android:textColor="#FE6404"
+                                         android:textSize="12dp"
+                                         android:layout_gravity="center"
+                                         android:textStyle="bold"
+                                         app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                         app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                     </TextView>
+                                 </LinearLayout>
+
+                             </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                         </androidx.cardview.widget.CardView>
+
+                     </androidx.constraintlayout.widget.ConstraintLayout>
+                     <ImageView
+                         android:id = "@+id/iv_img_lingquanzhongxin"
+                         android:layout_width="match_parent"
+                         android:layout_height="127dp"
+                         android:scaleType="fitXY"
+                         android:src="@drawable/mytaobaoimg2"
+                         app:layout_constraintTop_toBottomOf="@+id/conx_kuaidi"
+                         >
+
+                     </ImageView>
+                     <androidx.constraintlayout.widget.ConstraintLayout
+                         android:id = "@+id/conx_babanongchang"
+                         android:layout_width="match_parent"
+                         android:layout_height="100dp"
+                         android:background="#F4F5F9"
+                         app:layout_constraintTop_toBottomOf="@+id/iv_img_lingquanzhongxin"
+                         app:layout_constraintLeft_toLeftOf="parent">
+                         <androidx.cardview.widget.CardView
+                             android:layout_width="match_parent"
+                             android:layout_height="match_parent"
+                             android:layout_margin="10dp"
+                             app:cardCornerRadius="5dp"
+                             app:cardElevation="0dp"
+                             app:layout_constraintBottom_toBottomOf="parent"
+                             app:layout_constraintLeft_toLeftOf="parent"
+                             app:layout_constraintTop_toTopOf="parent"
+                             app:layout_constraintRight_toRightOf="parent"
+                             >
+                             <androidx.constraintlayout.widget.ConstraintLayout
+                                 android:layout_width="match_parent"
+                                 android:layout_height="match_parent"
+                                 >
+                                 <LinearLayout
+                                     app:layout_constraintHorizontal_chainStyle="spread"
+                                     android:id="@+id/ll_babanongchang_05"
+                                     android:layout_width="wrap_content"
+                                     android:layout_height="match_parent"
+
+                                     android:layout_marginTop="10dp"
+                                     android:layout_marginBottom="10dp"
+                                     android:orientation="vertical"
+                                     app:layout_constraintBottom_toBottomOf="parent"
+                                     app:layout_constraintLeft_toLeftOf="parent"
+                                     app:layout_constraintRight_toLeftOf="@+id/ll_lingtaojingbi_05"
+                                     app:layout_constraintTop_toTopOf="parent">
+                                     <ImageView
+
+                                         android:layout_width="35dp"
+                                         android:layout_height="35dp"
+                                         android:layout_gravity="center"
+                                         android:src="@drawable/babanongchang"
+                                         app:layout_constraintLeft_toRightOf="@+id/cv_top01_huiyuan_mytop"
+                                         app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                     </ImageView>
+                                     <TextView
+                                         android:layout_width="wrap_content"
+                                         android:layout_height="wrap_content"
+
+                                         android:text="芭芭农场"
+                                         android:textColor="#000000"
+                                         android:textSize="11dp"
+                                         android:layout_marginTop="5dp"
+                                         android:layout_gravity="center"
+
+                                         app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                         app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                     </TextView>
+                                 </LinearLayout>
+
+                                 <LinearLayout
+
+
+                                     android:id="@+id/ll_lingtaojingbi_05"
+                                     android:layout_width="wrap_content"
+                                     android:layout_height="match_parent"
+
+                                     android:layout_marginTop="10dp"
+                                     android:layout_marginBottom="10dp"
+                                     android:orientation="vertical"
+                                     app:layout_constraintBottom_toBottomOf="parent"
+                                     app:layout_constraintLeft_toRightOf="@+id/ll_babanongchang_05"
+                                     app:layout_constraintRight_toLeftOf="@+id/ll_hongbaoqiandao_05">
+
+                                     <ImageView
+                                         android:layout_width="35dp"
+                                         android:layout_height="35dp"
+                                         android:layout_gravity="center"
+                                         android:scaleType="fitXY"
+                                         android:src="@drawable/lingtaojingbi"
+                                         >
+
+                                     </ImageView>
+                                     <TextView
+                                         android:layout_width="wrap_content"
+                                         android:layout_height="wrap_content"
+
+                                         android:text="领淘金币"
+                                         android:textColor="#000000"
+                                         android:textSize="11dp"
+                                         android:layout_marginTop="5dp"
+                                         android:layout_gravity="center"
+
+                                         >
+
+                                     </TextView>
+                                 </LinearLayout>
+
+                                 <LinearLayout
+
+
+                                     android:id="@+id/ll_hongbaoqiandao_05"
+                                     android:layout_width="wrap_content"
+                                     android:layout_height="match_parent"
+
+                                     android:layout_marginTop="10dp"
+                                     android:layout_marginBottom="10dp"
+                                     android:orientation="vertical"
+                                     app:layout_constraintBottom_toBottomOf="parent"
+                                     app:layout_constraintLeft_toRightOf="@+id/ll_lingtaojingbi_05"
+                                     app:layout_constraintRight_toLeftOf="@+id/ll_youxizhongxin_05"
+                                     app:layout_constraintTop_toTopOf="parent">
+
+                                     <ImageView
+
+                                         android:layout_width="35dp"
+                                         android:layout_height="35dp"
+                                         android:layout_gravity="center"
+                                         android:src="@drawable/hongbao"
+                                         app:layout_constraintLeft_toRightOf="@+id/cv_top01_huiyuan_mytop"
+                                         app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                     </ImageView>
+                                     <TextView
+                                         android:layout_width="wrap_content"
+                                         android:layout_height="wrap_content"
+
+                                         android:text="红包签到"
+                                         android:textColor="#000000"
+                                         android:textSize="11dp"
+                                         android:layout_marginTop="5dp"
+                                         android:layout_gravity="center"
+
+                                         app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                         app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                     </TextView>
+                                 </LinearLayout>
+
+                                 <LinearLayout
+
+
+                                     android:id="@+id/ll_youxizhongxin_05"
+                                     android:layout_width="wrap_content"
+                                     android:layout_height="match_parent"
+
+                                     android:layout_marginTop="10dp"
+                                     android:layout_marginBottom="10dp"
+                                     android:orientation="vertical"
+                                     app:layout_constraintBottom_toBottomOf="parent"
+                                     app:layout_constraintLeft_toRightOf="@+id/ll_hongbaoqiandao_05"
+                                     app:layout_constraintRight_toLeftOf="@+id/ll_lianlianxiao_05"
+                                     app:layout_constraintTop_toTopOf="parent">
+
+                                     <ImageView
+
+                                         android:layout_width="35dp"
+                                         android:layout_height="35dp"
+                                         android:layout_gravity="center"
+                                         android:src="@drawable/youxizhongxin"
+                                         app:layout_constraintLeft_toRightOf="@+id/cv_top01_huiyuan_mytop"
+                                         app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                     </ImageView>
+                                     <TextView
+                                         android:layout_width="wrap_content"
+                                         android:layout_height="wrap_content"
+                                         android:textColor="#000000"
+                                         android:textSize="11dp"
+                                         android:layout_marginTop="5dp"
+                                         android:text="游戏中心"
+
+                                         android:layout_gravity="center"
+
+                                         app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                         app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                     </TextView>
+                                 </LinearLayout>
+
+                                 <LinearLayout
+
+
+                                     android:id="@+id/ll_lianlianxiao_05"
+                                     android:layout_width="wrap_content"
+                                     android:layout_height="match_parent"
+                                     android:layout_marginTop="10dp"
+                                     android:layout_marginBottom="10dp"
+                                     android:orientation="vertical"
+                                     app:layout_constraintBottom_toBottomOf="parent"
+                                     app:layout_constraintLeft_toRightOf="@+id/ll_youxizhongxin_05"
+                                     app:layout_constraintRight_toLeftOf="@+id/ll_shiyonglingqu_05"
+                                     app:layout_constraintTop_toTopOf="parent">
+
+                                     <ImageView
+
+                                         android:layout_width="35dp"
+                                         android:layout_height="35dp"
+                                         android:layout_gravity="center"
+                                         android:src="@drawable/lianlianxiao"
+                                         app:layout_constraintLeft_toRightOf="@+id/cv_top01_huiyuan_mytop"
+                                         app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                     </ImageView>
+                                     <TextView
+                                         android:layout_width="wrap_content"
+                                         android:layout_height="wrap_content"
+
+                                         android:text="连连消"
+                                         android:textColor="#000000"
+                                         android:textSize="11dp"
+                                         android:layout_marginTop="5dp"
+                                         android:layout_gravity="center"
+
+                                         app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                         app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                     </TextView>
+                                 </LinearLayout>
+                                 <LinearLayout
+
+                                     android:id="@+id/ll_shiyonglingqu_05"
+                                     android:layout_width="wrap_content"
+                                     android:layout_height="match_parent"
+
+                                     android:layout_marginTop="10dp"
+                                     android:layout_marginBottom="10dp"
+                                     android:orientation="vertical"
+                                     app:layout_constraintBottom_toBottomOf="parent"
+                                     app:layout_constraintLeft_toRightOf="@+id/ll_lianlianxiao_05"
+                                     app:layout_constraintRight_toRightOf="parent"
+                                     app:layout_constraintTop_toTopOf="parent">
+
+                                     <ImageView
+
+                                         android:layout_width="35dp"
+                                         android:layout_height="35dp"
+                                         android:layout_gravity="center"
+                                         android:src="@drawable/shiyonglingqu1"
+                                         android:scaleType="fitXY"
+                                         app:layout_constraintLeft_toRightOf="@+id/cv_top01_huiyuan_mytop"
+                                         app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                     </ImageView>
+                                     <TextView
+                                         android:layout_width="wrap_content"
+                                         android:layout_height="wrap_content"
+
+                                         android:text="使用领取"
+                                         android:textColor="#000000"
+                                         android:textSize="11dp"
+                                         android:layout_marginTop="5dp"
+                                         android:layout_gravity="center"
+
+                                         app:layout_constraintLeft_toRightOf="@+id/iv_top01_dianpu_mytop"
+                                         app:layout_constraintTop_toBottomOf="@+id/tv_top01_name_mytop">
+
+                                     </TextView>
+                                 </LinearLayout>
+
+                             </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                         </androidx.cardview.widget.CardView>
+
+                     </androidx.constraintlayout.widget.ConstraintLayout>
+                     <LinearLayout
+                         app:layout_constraintTop_toBottomOf="@+id/conx_babanongchang"
+                         app:layout_constraintLeft_toLeftOf="parent"
+                         android:layout_width="match_parent"
+                         android:layout_height="wrap_content"
+                         android:orientation="vertical"
+                         android:background="#FBFBFB"
+                         >
+                         <com.google.android.material.tabs.TabLayout
+
+                             android:id = "@+id/tl_mytaobao"
+                             android:layout_width="wrap_content"
+                             android:layout_height="45dp"
+                             app:tabRippleColor="@null"
+                             app:tabIndicatorFullWidth="false"
+                             app:tabTextColor="#90000000"
+                             app:tabIndicatorGravity="bottom"
+                             app:tabIndicatorColor="@color/orangetaobao"
+                             app:tabIndicator = "@drawable/mytaobaoidt_shape"
+                             android:background="#FBFBFB"
+
+                             >
+
+                         </com.google.android.material.tabs.TabLayout>
+
+                     </LinearLayout>
+
+                 </androidx.constraintlayout.widget.ConstraintLayout>
+             </com.google.android.material.appbar.CollapsingToolbarLayout>
+         </com.google.android.material.appbar.AppBarLayout>
+         <androidx.viewpager2.widget.ViewPager2
+             app:layout_behavior="com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior"
+             android:id = "@+id/vp2_mytaobao"
+             android:layout_width="match_parent"
+             android:layout_height="match_parent"
+
+             >
+
+         </androidx.viewpager2.widget.ViewPager2>
+     </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id = "@+id/top01_gone_mytaobao"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        android:background="#FEE8EA"
+        android:visibility="gone">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="20dp"
+            android:text="听说你也喜欢雪"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+        </TextView>
+        <TextView
+            android:id="@+id/tv_dizhi_top00"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="13dp"
+            android:layout_marginTop="24dp"
+            android:text="地址"
+            android:textColor="#000000"
+            android:textSize="13dp"
+            app:layout_constraintRight_toLeftOf="@+id/tv_kefu_top00"
+            app:layout_constraintTop_toTopOf="parent">
+
+        </TextView>
+        <TextView
+            android:id="@+id/tv_kefu_top00"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="13dp"
+            android:layout_marginTop="24dp"
+            android:text="官方客服"
+            android:textColor="#000000"
+            android:textSize="13dp"
+            app:layout_constraintRight_toLeftOf="@+id/tv_shezhi_top00"
+            app:layout_constraintTop_toTopOf="parent">
+
+        </TextView>
+        <TextView
+            android:layout_marginRight="10dp"
+            android:id="@+id/tv_shezhi_top00"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="13dp"
+            android:layout_marginTop="24dp"
+            android:text="设置"
+            android:textColor="#000000"
+            android:textSize="13dp"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+        </TextView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout
+        android:id = "@+id/top02_gone_mytaobao"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#FBFBFB"
+        app:layout_constraintTop_toBottomOf="@+id/top01_gone_mytaobao"
+        app:layout_constraintLeft_toLeftOf="parent"
+        android:visibility="gone"
+        >
+        <com.google.android.material.tabs.TabLayout
+            android:id = "@+id/top022_gone_mytaobao"
+            android:layout_width="wrap_content"
+            android:layout_height="45dp"
+            app:tabRippleColor="@null"
+            app:tabIndicatorFullWidth="false"
+            app:tabTextColor="#90000000"
+            app:tabIndicatorGravity="bottom"
+            app:tabIndicatorColor="@color/orangetaobao"
+            app:tabIndicator = "@drawable/mytaobaoidt_shape"
+            android:background="#FBFBFB"
+            >
+
+        </com.google.android.material.tabs.TabLayout>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
